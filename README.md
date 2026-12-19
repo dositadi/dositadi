@@ -104,7 +104,7 @@ A reference implementation that guarantees **each session has exactly one valid 
 ## GitHub at a glance
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=dositadi&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&hide_rank=true&theme=transparent" alt="GitHub stats" />
+  <img height="165" src="https://streak-stats.demolab.com?user=dositadi&hide_border=true&theme=transparent" alt="GitHub contributions and streak" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dositadi&layout=compact&langs_count=6&hide=jupyter%20notebook,html,css,cmake,c%2B%2B,c,swift,kotlin,objective-c&hide_border=true&theme=transparent" alt="Most used languages" />
 </div>
 
