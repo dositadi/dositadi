@@ -30,6 +30,18 @@ Backend engineer focused on **Go** and **Rust**. I build services the way they'r
 ---
 
 ## Featured work
+### [Paysplit](https://github.com/pay-split-inc/paysplit-api) — A Fintech Salary Distributor Platform
+`Rust` `Axum` `Tokio` `SQLx` `PostgreSQL` `Docker` `River` `Redis` `Dojah` `Flutterwave` · Client: [`React` `TypeScript`](https://github.com/pay-split-inc/paysplit-web)
+
+A full-stack service that a salaried person a salary account. When their pay lands, their own rules share it out at once: into wallets for their goals, and to the people they support.
+
+- JWT authentication with refresh-token rotation; passwords hashed with Argon2
+- Background jobs with River; ACID transaction and ledger with Postgres; Database access with SQLx
+- Caching, rate limits, lockout, OTP codes with Redis;
+- Virtual Accounts and transfers with Flutterwave; KYC verification for BVN and NIN lookups,selfie liveness, face match against ID record with Dojah
+- Email service with Brevo
+- Web and HTTP services with Axum
+- Frontend in domain, application, infrastructure and presentation layers, with tests in every layer and automated GitHub Actions deployment
 
 ### [HashRoute](https://github.com/dositadi/HashRoute) — URL-shortening platform
 `Rust` `Axum` `Tokio` `SQLx` `PostgreSQL` `Docker` · Client: [`React` `TypeScript`](https://github.com/dositadi/HashRoute-Frontend)
